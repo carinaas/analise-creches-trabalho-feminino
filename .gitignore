@@ -1,0 +1,10 @@
+# Ignora arquivos de dados e bases brutas
+data/
+*.csv
+*.parquet
+*.zip
+
+# Ignora ambiente virtual do Python e caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
